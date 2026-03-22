@@ -1,0 +1,8 @@
+[package]
+name = "linehaul"
+version = "0.0.0"
+edition = "2024"
+description = "A toy freight simulation engine modeling rail networks, stations, trains, and cargo flow."
+license = "MIT"
+
+[dependencies]
